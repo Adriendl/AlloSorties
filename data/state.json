@@ -1,15 +1,15 @@
 {
  "version": 1,
  "last_run": {
-  "date": "2026-11-26",
-  "catalog_size": 195
+  "date": "2026-12-03",
+  "catalog_size": 201
  },
  "films": {
   "780": {
    "title_fr": "La Reine Kelly",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 4,
    "tmdb": {
@@ -25,8 +25,8 @@
    "title_fr": "Peking Opera Blues",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 11,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 16,
    "tmdb": {
     "status": "ok",
@@ -41,8 +41,8 @@
    "title_fr": "Nadja",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 0,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 2,
    "tmdb": {
     "status": "ok",
@@ -89,12 +89,12 @@
    "title_fr": "Pierre ou les ambiguïtés",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 3,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 35717,
     "score": 0.167,
     "reason": "meilleur candidat Pola X (1999) #35717 score 0.17"
@@ -216,8 +216,8 @@
    "title_fr": "L’Arabe",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 65,
+   "last_seen": "2026-12-03",
+   "last_seances": 44,
    "peak_seances": 69,
    "tmdb": {
     "status": "ok",
@@ -232,7 +232,7 @@
    "title_fr": "Volcans : Plongez au cœur du cratère",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -242,6 +242,22 @@
     "imdb_id": "tt6164238",
     "poster_path": "/i9N5hnCPKhefUF4RkWxp2XenxI4.jpg",
     "score": 1.0
+   }
+  },
+  "272596": {
+   "title_fr": "StringLess",
+   "release_date": "2026-12-06",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
+   "peak_seances": 1,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1505718,
+    "imdb_id": "tt9237806",
+    "poster_path": "/gMHGPsZBg8db4iIFzuDOevnnW93.jpg",
+    "score": 0.9
    }
   },
   "276608": {
@@ -280,12 +296,12 @@
    "title_fr": "Ma nudité ne sert à rien",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 3,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 5,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 575849,
     "score": 0.8,
     "reason": "meilleur candidat Ma Nudité Ne Sert à Rien (2019) #575849 score 0.80"
@@ -327,8 +343,8 @@
    "title_fr": "L'Espèce explosive",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 20,
+   "last_seen": "2026-12-03",
+   "last_seances": 11,
    "peak_seances": 298,
    "tmdb": {
     "status": "ok",
@@ -423,8 +439,8 @@
    "title_fr": "L'île des souvenirs",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 257,
+   "last_seen": "2026-12-03",
+   "last_seances": 129,
    "peak_seances": 791,
    "tmdb": {
     "status": "ok",
@@ -439,8 +455,8 @@
    "title_fr": "Wild Horse Nine",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 793,
+   "last_seen": "2026-12-03",
+   "last_seances": 561,
    "peak_seances": 793,
    "tmdb": {
     "status": "ok",
@@ -455,9 +471,9 @@
    "title_fr": "Gabin",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 377,
-   "peak_seances": 377,
+   "last_seen": "2026-12-03",
+   "last_seances": 433,
+   "peak_seances": 433,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -471,8 +487,8 @@
    "title_fr": "Ton animal maternel",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 17,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 120,
    "tmdb": {
     "status": "ok",
@@ -487,7 +503,7 @@
    "title_fr": "Drei Kameradinnen",
    "release_date": "2026-11-05",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 5,
    "tmdb": {
@@ -515,12 +531,28 @@
     "score": 1.0
    }
   },
+  "302095": {
+   "title_fr": "Du fioul dans les artères",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 177,
+   "peak_seances": 177,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1084814,
+    "imdb_id": "tt35495082",
+    "poster_path": "/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+    "score": 1.0
+   }
+  },
   "302738": {
    "title_fr": "Joyeuse Jungle !",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 29,
+   "last_seen": "2026-12-03",
+   "last_seances": 15,
    "peak_seances": 355,
    "tmdb": {
     "status": "ok",
@@ -599,12 +631,12 @@
    "title_fr": "Délivre-nous du Mal",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 153,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1731954,
     "score": 1.1,
     "reason": "meilleur candidat Délivre-Nous du Mal (2026) #1731954 score 1.10, pas d'imdb_id"
@@ -614,8 +646,8 @@
    "title_fr": "L'Âge d'Or",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 296,
+   "last_seen": "2026-12-03",
+   "last_seances": 239,
    "peak_seances": 296,
    "tmdb": {
     "status": "ok",
@@ -630,8 +662,8 @@
    "title_fr": "Everytime",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 111,
+   "last_seen": "2026-12-03",
+   "last_seances": 71,
    "peak_seances": 122,
    "tmdb": {
     "status": "ok",
@@ -646,9 +678,9 @@
    "title_fr": "Billie, à la croisée des mondes",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 955,
-   "peak_seances": 955,
+   "last_seen": "2026-12-03",
+   "last_seances": 1164,
+   "peak_seances": 1164,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -658,12 +690,28 @@
     "score": 1.0
    }
   },
+  "312651": {
+   "title_fr": "Violent Night 2",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 234,
+   "peak_seances": 234,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1078446,
+    "imdb_id": "tt32432428",
+    "poster_path": "/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+    "score": 1.0
+   }
+  },
   "313150": {
    "title_fr": "Butterfly Jam",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 9,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 91,
    "tmdb": {
     "status": "ok",
@@ -671,6 +719,22 @@
     "tmdb_id": 920647,
     "imdb_id": "tt15005870",
     "poster_path": "/51ZAUOiqz5HCMT1vkhiBocrrWLg.jpg",
+    "score": 1.0
+   }
+  },
+  "313265": {
+   "title_fr": "Astérix - Le Royaume de Nubie",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 1090,
+   "peak_seances": 1090,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1084728,
+    "imdb_id": "tt32243339",
+    "poster_path": "/p6PFYB8TSFrVcF2eFTIt39cL4eK.jpg",
     "score": 1.0
    }
   },
@@ -710,8 +774,8 @@
    "title_fr": "Hope",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 261,
+   "last_seen": "2026-12-03",
+   "last_seances": 123,
    "peak_seances": 449,
    "tmdb": {
     "status": "ok",
@@ -726,8 +790,8 @@
    "title_fr": "Street Fighter",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 11,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 440,
    "tmdb": {
     "status": "ok",
@@ -790,8 +854,8 @@
    "title_fr": "Klara et le soleil",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 13,
+   "last_seen": "2026-12-03",
+   "last_seances": 4,
    "peak_seances": 44,
    "tmdb": {
     "status": "ok",
@@ -822,9 +886,9 @@
    "title_fr": "Camembert",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 882,
-   "peak_seances": 882,
+   "last_seen": "2026-12-03",
+   "last_seances": 1085,
+   "peak_seances": 1085,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -886,8 +950,8 @@
    "title_fr": "L'Invitation",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 661,
    "tmdb": {
     "status": "ok",
@@ -902,8 +966,8 @@
    "title_fr": "La Gradiva",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 303,
+   "last_seen": "2026-12-03",
+   "last_seances": 220,
    "peak_seances": 534,
    "tmdb": {
     "status": "ok",
@@ -918,8 +982,8 @@
    "title_fr": "Les Survivants du Che",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 11,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 340,
    "tmdb": {
     "status": "ok",
@@ -950,8 +1014,8 @@
    "title_fr": "Englouti",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 319,
    "tmdb": {
     "status": "ok",
@@ -966,8 +1030,8 @@
    "title_fr": "Rose",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 14,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 433,
    "tmdb": {
     "status": "ok",
@@ -1014,7 +1078,7 @@
    "title_fr": "Festin boréal",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
@@ -1046,8 +1110,8 @@
    "title_fr": "Le Corset",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 316,
+   "last_seen": "2026-12-03",
+   "last_seances": 223,
    "peak_seances": 1017,
    "tmdb": {
     "status": "ok",
@@ -1062,8 +1126,8 @@
    "title_fr": "Wicker",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 48,
+   "last_seen": "2026-12-03",
+   "last_seances": 26,
    "peak_seances": 195,
    "tmdb": {
     "status": "ok",
@@ -1078,8 +1142,8 @@
    "title_fr": "L'Affaire Marie-Claire",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 1110,
+   "last_seen": "2026-12-03",
+   "last_seances": 561,
    "peak_seances": 1158,
    "tmdb": {
     "status": "ok",
@@ -1094,8 +1158,8 @@
    "title_fr": "Les Héros du Louvre",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 4,
    "peak_seances": 991,
    "tmdb": {
     "status": "ok",
@@ -1110,8 +1174,8 @@
    "title_fr": "Les Yeux Verts",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 124,
+   "last_seen": "2026-12-03",
+   "last_seances": 91,
    "peak_seances": 154,
    "tmdb": {
     "status": "ok",
@@ -1126,8 +1190,8 @@
    "title_fr": "Histoires De La Nuit",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 835,
    "tmdb": {
     "status": "ok",
@@ -1158,7 +1222,7 @@
    "title_fr": "Aro Berria",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -1189,8 +1253,8 @@
    "title_fr": "La Ligne bleue",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 9,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 49,
    "tmdb": {
     "status": "ok",
@@ -1253,8 +1317,8 @@
    "title_fr": "Les Misérables",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 435,
+   "last_seen": "2026-12-03",
+   "last_seances": 250,
    "peak_seances": 1348,
    "tmdb": {
     "status": "ok",
@@ -1301,8 +1365,8 @@
    "title_fr": "Les Roches Rouges",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 8,
+   "last_seen": "2026-12-03",
+   "last_seances": 7,
    "peak_seances": 215,
    "tmdb": {
     "status": "ok",
@@ -1333,8 +1397,8 @@
    "title_fr": "Digger",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 11,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 988,
    "tmdb": {
     "status": "ok",
@@ -1358,6 +1422,22 @@
     "tmdb_id": 1001386,
     "imdb_id": "tt32537111",
     "poster_path": "/pBz98qJAA2PuIRzgHiLJWyG4xvi.jpg",
+    "score": 1.0
+   }
+  },
+  "327394": {
+   "title_fr": "27 ans et demi",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 25,
+   "peak_seances": 25,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1256192,
+    "imdb_id": "tt31869782",
+    "poster_path": "/vd1MQCTauba4oJBpCrwI7tvSfvp.jpg",
     "score": 1.0
    }
   },
@@ -1397,8 +1477,8 @@
    "title_fr": "La Vie d'une femme",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 3,
    "peak_seances": 1026,
    "tmdb": {
     "status": "ok",
@@ -1429,8 +1509,8 @@
    "title_fr": "Un hiver russe",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 30,
    "tmdb": {
     "status": "ok",
@@ -1445,8 +1525,8 @@
    "title_fr": "The Good Boy",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 22,
+   "last_seen": "2026-12-03",
+   "last_seances": 20,
    "peak_seances": 59,
    "tmdb": {
     "status": "ok",
@@ -1477,8 +1557,8 @@
    "title_fr": "Heart Of The Beast",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 104,
+   "last_seen": "2026-12-03",
+   "last_seances": 50,
    "peak_seances": 1121,
    "tmdb": {
     "status": "ok",
@@ -1493,12 +1573,12 @@
    "title_fr": "Leaving Amerika",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 4,
    "peak_seances": 6,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1241396,
     "score": 1.1,
     "reason": "meilleur candidat Leaving Amerika (2026) #1241396 score 1.10, pas d'imdb_id"
@@ -1572,9 +1652,9 @@
    "title_fr": "Demain je tombe amoureux",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 577,
-   "peak_seances": 577,
+   "last_seen": "2026-12-03",
+   "last_seances": 712,
+   "peak_seances": 712,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -1588,7 +1668,7 @@
    "title_fr": "Pressure",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 5,
    "peak_seances": 874,
    "tmdb": {
@@ -1604,9 +1684,9 @@
    "title_fr": "Hunger Games : Lever de soleil sur la moisson",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 942,
-   "peak_seances": 942,
+   "last_seen": "2026-12-03",
+   "last_seances": 1028,
+   "peak_seances": 1028,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -1620,7 +1700,7 @@
    "title_fr": "Les Ensorceleuses 2",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 451,
    "tmdb": {
@@ -1636,8 +1716,8 @@
    "title_fr": "Ma toute petite école",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 202,
+   "last_seen": "2026-12-03",
+   "last_seances": 135,
    "peak_seances": 261,
    "tmdb": {
     "status": "ok",
@@ -1648,12 +1728,27 @@
     "score": 1.0
    }
   },
+  "1000006086": {
+   "title_fr": "Wakhri",
+   "release_date": "2026-11-10",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
+   "peak_seances": 0,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 137167,
+    "score": 0.129,
+    "reason": "meilleur candidat Saadi Wakhri Hai Shaan (2012) #137167 score 0.13"
+   }
+  },
   "1000007346": {
    "title_fr": "Le Monde à l'endroit",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 39,
+   "last_seen": "2026-12-03",
+   "last_seances": 14,
    "peak_seances": 79,
    "tmdb": {
     "status": "ok",
@@ -1668,8 +1763,8 @@
    "title_fr": "Notre salut",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 78,
+   "last_seen": "2026-12-03",
+   "last_seances": 51,
    "peak_seances": 1051,
    "tmdb": {
     "status": "ok",
@@ -1716,7 +1811,7 @@
    "title_fr": "Lesvia",
    "release_date": "2026-09-22",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
@@ -1732,8 +1827,8 @@
    "title_fr": "Le dernier repas",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "ok",
@@ -1779,8 +1874,8 @@
    "title_fr": "Fais-moi un signe",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 117,
+   "last_seen": "2026-12-03",
+   "last_seances": 90,
    "peak_seances": 117,
    "tmdb": {
     "status": "ok",
@@ -1795,7 +1890,7 @@
    "title_fr": "Le Jardin de Madame Hu",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 6,
    "tmdb": {
@@ -1811,8 +1906,8 @@
    "title_fr": "La libertad doble",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 52,
+   "last_seen": "2026-12-03",
+   "last_seances": 51,
    "peak_seances": 52,
    "tmdb": {
     "status": "ok",
@@ -1827,8 +1922,8 @@
    "title_fr": "Adieu monde cruel",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 280,
    "tmdb": {
     "status": "ok",
@@ -1843,8 +1938,8 @@
    "title_fr": "Où vont les âmes",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 36,
    "tmdb": {
     "status": "ok",
@@ -1859,8 +1954,8 @@
    "title_fr": "Le Mystère Lucy Lost",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 327,
+   "last_seen": "2026-12-03",
+   "last_seances": 195,
    "peak_seances": 531,
    "tmdb": {
     "status": "ok",
@@ -1868,6 +1963,22 @@
     "tmdb_id": 1217954,
     "imdb_id": "tt10569744",
     "poster_path": "/ucEnLbYQDdzE0bjGPhnVEbdu7kd.jpg",
+    "score": 1.0
+   }
+  },
+  "1000012542": {
+   "title_fr": "100 Litres",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
+   "peak_seances": 0,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1204016,
+    "imdb_id": "tt33311744",
+    "poster_path": "/rv5mLxxC1CRWJC3hDxzPx2Hetb8.jpg",
     "score": 1.0
    }
   },
@@ -1953,8 +2064,8 @@
    "title_fr": "Mochy",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 223,
+   "last_seen": "2026-12-03",
+   "last_seances": 131,
    "peak_seances": 894,
    "tmdb": {
     "status": "ok",
@@ -1969,7 +2080,7 @@
    "title_fr": "Primetime",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 6,
    "peak_seances": 342,
    "tmdb": {
@@ -2001,7 +2112,7 @@
    "title_fr": "Maoussi",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 14,
    "tmdb": {
@@ -2010,6 +2121,22 @@
     "tmdb_id": 1491788,
     "imdb_id": "tt4360470",
     "poster_path": "/hHCuk7qiZC4Zsc40ALSsPsu2VnI.jpg",
+    "score": 1.0
+   }
+  },
+  "1000014166": {
+   "title_fr": "Le Lièvre",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 31,
+   "peak_seances": 31,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1380469,
+    "imdb_id": "tt35495046",
+    "poster_path": "/11mU7FwpADhvCVszXKAam2cXG3t.jpg",
     "score": 1.0
    }
   },
@@ -2033,8 +2160,8 @@
    "title_fr": "Godzilla Minus Zero",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 244,
+   "last_seen": "2026-12-03",
+   "last_seances": 130,
    "peak_seances": 326,
    "tmdb": {
     "status": "ok",
@@ -2049,9 +2176,9 @@
    "title_fr": "Paper Tiger",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 454,
-   "peak_seances": 454,
+   "last_seen": "2026-12-03",
+   "last_seances": 604,
+   "peak_seances": 604,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -2065,8 +2192,8 @@
    "title_fr": "Sham",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 4,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 194,
    "tmdb": {
     "status": "ok",
@@ -2113,8 +2240,8 @@
    "title_fr": "Verity",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 554,
    "tmdb": {
     "status": "ok",
@@ -2145,9 +2272,9 @@
    "title_fr": "Mon beau-père, ma belle-fille et moi",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 532,
-   "peak_seances": 532,
+   "last_seen": "2026-12-03",
+   "last_seances": 608,
+   "peak_seances": 608,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -2161,8 +2288,8 @@
    "title_fr": "Clayface",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 110,
+   "last_seen": "2026-12-03",
+   "last_seances": 56,
    "peak_seances": 383,
    "tmdb": {
     "status": "ok",
@@ -2209,9 +2336,9 @@
    "title_fr": "Les Braves (Coward)",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 420,
-   "peak_seances": 420,
+   "last_seen": "2026-12-03",
+   "last_seances": 474,
+   "peak_seances": 474,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -2241,7 +2368,7 @@
    "title_fr": "Out of Place",
    "release_date": "2026-09-24",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
@@ -2289,7 +2416,7 @@
    "title_fr": "Jailer 2",
    "release_date": "2026-10-16",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 33,
    "tmdb": {
@@ -2305,8 +2432,8 @@
    "title_fr": "Karma",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 612,
+   "last_seen": "2026-12-03",
+   "last_seances": 402,
    "peak_seances": 1187,
    "tmdb": {
     "status": "ok",
@@ -2337,8 +2464,8 @@
    "title_fr": "Malika",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 286,
+   "last_seen": "2026-12-03",
+   "last_seances": 241,
    "peak_seances": 286,
    "tmdb": {
     "status": "ok",
@@ -2353,8 +2480,8 @@
    "title_fr": "Resident Evil",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 31,
+   "last_seen": "2026-12-03",
+   "last_seances": 19,
    "peak_seances": 723,
    "tmdb": {
     "status": "ok",
@@ -2369,8 +2496,8 @@
    "title_fr": "Mikusu Modan",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 8,
    "tmdb": {
     "status": "ok",
@@ -2385,7 +2512,7 @@
    "title_fr": "Low Expectations",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 6,
    "peak_seances": 60,
    "tmdb": {
@@ -2401,8 +2528,8 @@
    "title_fr": "Ducobu et le fantôme de Saint-Potache",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 190,
+   "last_seen": "2026-12-03",
+   "last_seances": 85,
    "peak_seances": 1249,
    "tmdb": {
     "status": "ok",
@@ -2415,8 +2542,8 @@
    "title_fr": "Izolyatsia",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 12,
    "tmdb": {
     "status": "ok",
@@ -2461,8 +2588,8 @@
    "title_fr": "Le Fantôme de l'Opéra",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 218,
+   "last_seen": "2026-12-03",
+   "last_seances": 57,
    "peak_seances": 921,
    "tmdb": {
     "status": "ok",
@@ -2541,8 +2668,8 @@
    "title_fr": "Les Contrebandiers",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 641,
    "tmdb": {
     "status": "ok",
@@ -2573,9 +2700,9 @@
    "title_fr": "Une femme comme Eva",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 3,
-   "peak_seances": 3,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
+   "peak_seances": 5,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -2589,8 +2716,8 @@
    "title_fr": "Comment braquer une banque",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 153,
+   "last_seen": "2026-12-03",
+   "last_seances": 65,
    "peak_seances": 232,
    "tmdb": {
     "status": "ok",
@@ -2605,8 +2732,8 @@
    "title_fr": "Moulin",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 1041,
+   "last_seen": "2026-12-03",
+   "last_seances": 529,
    "peak_seances": 1380,
    "tmdb": {
     "status": "ok",
@@ -2653,12 +2780,12 @@
    "title_fr": "The Paradise",
    "release_date": "2026-09-24",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 29,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1446205,
     "score": 0.727,
     "reason": "meilleur candidat Super Paradise (2025) #1446205 score 0.73"
@@ -2668,8 +2795,8 @@
    "title_fr": "À jamais les premières",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 71,
+   "last_seen": "2026-12-03",
+   "last_seances": 58,
    "peak_seances": 74,
    "tmdb": {
     "status": "ok",
@@ -2680,12 +2807,28 @@
     "score": 1.0
    }
   },
+  "1000021740": {
+   "title_fr": "Behemoth!",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 174,
+   "peak_seances": 174,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1452168,
+    "imdb_id": "tt36415529",
+    "poster_path": "/lGh0RY9yRkSBm4H7xNmfUyQzpKe.jpg",
+    "score": 1.0
+   }
+  },
   "1000021751": {
    "title_fr": "Ohong Village",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 7,
    "tmdb": {
     "status": "ok",
@@ -2700,7 +2843,7 @@
    "title_fr": "Billie Melody",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 213,
    "tmdb": {
@@ -2730,7 +2873,7 @@
    "title_fr": "Oasis: Don't Look Back In Anger",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -2746,8 +2889,8 @@
    "title_fr": "Minotaure",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 79,
+   "last_seen": "2026-12-03",
+   "last_seances": 52,
    "peak_seances": 698,
    "tmdb": {
     "status": "ok",
@@ -2778,8 +2921,8 @@
    "title_fr": "Arsa",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "ok",
@@ -2858,12 +3001,12 @@
    "title_fr": "Casse-Noisette (The Royal Ballet)",
    "release_date": "2026-12-01",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 75,
+   "last_seen": "2026-12-03",
+   "last_seances": 20,
    "peak_seances": 75,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1702789,
     "score": 0.629,
     "reason": "meilleur candidat Royal Ballet & Opera 2026/27: Romeo and Juliet (2027) #1702789 score 0.63"
@@ -2889,9 +3032,9 @@
    "title_fr": "Jupiter",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 798,
-   "peak_seances": 798,
+   "last_seen": "2026-12-03",
+   "last_seances": 1038,
+   "peak_seances": 1038,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -2937,9 +3080,9 @@
    "title_fr": "3670",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
-   "peak_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 7,
+   "peak_seances": 7,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -2953,8 +3096,8 @@
    "title_fr": "Malfaisante",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 119,
+   "last_seen": "2026-12-03",
+   "last_seances": 75,
    "peak_seances": 491,
    "tmdb": {
     "status": "ok",
@@ -2969,7 +3112,7 @@
    "title_fr": "Mandaadi",
    "release_date": "2026-09-10",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 6,
    "tmdb": {
@@ -2981,11 +3124,26 @@
     "reason": "wikidata"
    }
   },
+  "1000023399": {
+   "title_fr": "Queer me",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
+   "peak_seances": 6,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1533714,
+    "score": 1.1,
+    "reason": "meilleur candidat Queer Me (2026) #1533714 score 1.10, pas d'imdb_id"
+   }
+  },
   "1000023438": {
    "title_fr": "Her Private Hell",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 50,
    "tmdb": {
@@ -3001,8 +3159,8 @@
    "title_fr": "Ma famille de samouraïs",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 9,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 408,
    "tmdb": {
     "status": "ok",
@@ -3017,8 +3175,8 @@
    "title_fr": "Sanguine",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 19,
+   "last_seen": "2026-12-03",
+   "last_seances": 12,
    "peak_seances": 128,
    "tmdb": {
     "status": "ok",
@@ -3029,16 +3187,32 @@
     "score": 1.0
    }
   },
+  "1000023724": {
+   "title_fr": "Déjouer le loto",
+   "release_date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
+   "peak_seances": 0,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1425474,
+    "imdb_id": "tt35920484",
+    "poster_path": "/ica7KF24Ko72rE9AWBcKPl9JkhX.jpg",
+    "score": 1.0
+   }
+  },
   "1000023845": {
    "title_fr": "Vvaan",
    "release_date": "2026-09-25",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1384514,
     "score": 0.0,
     "reason": "meilleur candidat द वन (2026) #1384514 score 0.00"
@@ -3048,8 +3222,8 @@
    "title_fr": "Ni vue, ni connue",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 46,
+   "last_seen": "2026-12-03",
+   "last_seances": 26,
    "peak_seances": 870,
    "tmdb": {
     "status": "ok",
@@ -3080,8 +3254,8 @@
    "title_fr": "Shaun le Mouton : La Bêêête d'Halloween",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 165,
+   "last_seen": "2026-12-03",
+   "last_seances": 58,
    "peak_seances": 902,
    "tmdb": {
     "status": "ok",
@@ -3108,6 +3282,21 @@
     "score": 1.0
    }
   },
+  "1000024935": {
+   "title_fr": "Opération tramway",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
+   "peak_seances": 10,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1767143,
+    "score": 1.1,
+    "reason": "meilleur candidat Opération Tramway (2026) #1767143 score 1.10, pas d'imdb_id"
+   }
+  },
   "1000025598": {
    "title_fr": "La Chaleur",
    "release_date": "2026-07-08",
@@ -3128,8 +3317,8 @@
    "title_fr": "Garance",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 32,
+   "last_seen": "2026-12-03",
+   "last_seances": 25,
    "peak_seances": 1207,
    "tmdb": {
     "status": "ok",
@@ -3144,8 +3333,8 @@
    "title_fr": "Mémoire de fille",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 25,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 436,
    "tmdb": {
     "status": "ok",
@@ -3156,12 +3345,28 @@
     "score": 1.0
    }
   },
+  "1000026311": {
+   "title_fr": "Les Horizons disparus",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 54,
+   "peak_seances": 54,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1449737,
+    "imdb_id": "tt36322484",
+    "poster_path": "/dsUAZXVBhPVymyI5Ekq4HIChip5.jpg",
+    "score": 1.0
+   }
+  },
   "1000026622": {
    "title_fr": "Raison et sentiments",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 10,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 562,
    "tmdb": {
     "status": "ok",
@@ -3176,8 +3381,8 @@
    "title_fr": "The Social Reckoning",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 19,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 345,
    "tmdb": {
     "status": "ok",
@@ -3192,8 +3397,8 @@
    "title_fr": "Une femme aujourd’hui",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 124,
+   "last_seen": "2026-12-03",
+   "last_seances": 61,
    "peak_seances": 721,
    "tmdb": {
     "status": "ok",
@@ -3208,8 +3413,8 @@
    "title_fr": "Les Recommencements",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 18,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 41,
    "tmdb": {
     "status": "ok",
@@ -3224,8 +3429,8 @@
    "title_fr": "Ramayana : L'avènement d'une légende",
    "release_date": "2026-11-06",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 20,
+   "last_seen": "2026-12-03",
+   "last_seances": 11,
    "peak_seances": 105,
    "tmdb": {
     "status": "ok",
@@ -3272,8 +3477,8 @@
    "title_fr": "Hair, Paper, Water...",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 3,
    "peak_seances": 27,
    "tmdb": {
     "status": "ok",
@@ -3282,6 +3487,21 @@
     "imdb_id": "tt37538646",
     "poster_path": "/An8yeXt9EdQWDYtvFJgN1lVi5Eo.jpg",
     "score": 1.0
+   }
+  },
+  "1000027191": {
+   "title_fr": "Maatrubhumi",
+   "release_date": "2026-12-04",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 16,
+   "peak_seances": 16,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1475768,
+    "score": 0.0,
+    "reason": "meilleur candidat मातृभूमि (2026) #1475768 score 0.00"
    }
   },
   "1000027224": {
@@ -3304,8 +3524,8 @@
    "title_fr": "Gunmaaster G9",
    "release_date": "2026-11-27",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 3,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 3,
    "tmdb": {
     "status": "ok",
@@ -3320,8 +3540,8 @@
    "title_fr": "Kwibuka, se souvenir",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 18,
+   "last_seen": "2026-12-03",
+   "last_seances": 13,
    "peak_seances": 33,
    "tmdb": {
     "status": "ok",
@@ -3336,9 +3556,9 @@
    "title_fr": "Un bon petit soldat",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 456,
-   "peak_seances": 456,
+   "last_seen": "2026-12-03",
+   "last_seances": 600,
+   "peak_seances": 600,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -3352,12 +3572,12 @@
    "title_fr": "Ozzy & Black Sabbath : Back to the Beginning",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 312188,
     "score": 0.545,
     "reason": "meilleur candidat Ozzy Osbourne & Black Sabbath: On the Rock Trail () #312188 score 0.55"
@@ -3399,8 +3619,8 @@
    "title_fr": "Forty Love",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 134,
+   "last_seen": "2026-12-03",
+   "last_seances": 119,
    "peak_seances": 134,
    "tmdb": {
     "status": "ok",
@@ -3415,8 +3635,8 @@
    "title_fr": "La Tentazione",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 30,
+   "last_seen": "2026-12-03",
+   "last_seances": 17,
    "peak_seances": 70,
    "tmdb": {
     "status": "ok",
@@ -3431,8 +3651,8 @@
    "title_fr": "Écrire la vie : Annie Ernaux racontée par des lycéennes et des lycéens",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 75,
    "tmdb": {
     "status": "ok",
@@ -3463,8 +3683,8 @@
    "title_fr": "Qui vit encore",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 18,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 45,
    "tmdb": {
     "status": "ok",
@@ -3495,8 +3715,8 @@
    "title_fr": "Weed Eaters",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 5,
    "tmdb": {
     "status": "ok",
@@ -3511,9 +3731,9 @@
    "title_fr": "Ulya",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 83,
-   "peak_seances": 83,
+   "last_seen": "2026-12-03",
+   "last_seances": 89,
+   "peak_seances": 89,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -3527,8 +3747,8 @@
    "title_fr": "Justin le Juste",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 8,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 1058,
    "tmdb": {
     "status": "ok",
@@ -3573,8 +3793,8 @@
    "title_fr": "Fausse note",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 13,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 375,
    "tmdb": {
     "status": "ok",
@@ -3589,8 +3809,8 @@
    "title_fr": "Le Roi du Game",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 42,
+   "last_seen": "2026-12-03",
+   "last_seances": 16,
    "peak_seances": 501,
    "tmdb": {
     "status": "ok",
@@ -3621,7 +3841,7 @@
    "title_fr": "The Sea",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 29,
    "tmdb": {
@@ -3646,6 +3866,22 @@
     "tmdb_id": 1527009,
     "score": 1.1,
     "reason": "meilleur candidat QUE TON RÈGNE VIENNE : Une histoire du satanisme en France (2025) #1527009 score 1.10, pas d'imdb_id"
+   }
+  },
+  "1000031015": {
+   "title_fr": "Un peu avant minuit",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 190,
+   "peak_seances": 190,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1480672,
+    "imdb_id": "tt38807757",
+    "poster_path": "/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
+    "score": 1.0
    }
   },
   "1000031132": {
@@ -3680,12 +3916,28 @@
     "score": 1.0
    }
   },
+  "1000031164": {
+   "title_fr": "Fatherland",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 244,
+   "peak_seances": 244,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1437696,
+    "imdb_id": "tt37304295",
+    "poster_path": "/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+    "score": 1.0
+   }
+  },
   "1000031247": {
    "title_fr": "La Maison de nos rêves",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 114,
+   "last_seen": "2026-12-03",
+   "last_seances": 46,
    "peak_seances": 1030,
    "tmdb": {
     "status": "ok",
@@ -3700,7 +3952,7 @@
    "title_fr": "Flush",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 2,
    "peak_seances": 25,
    "tmdb": {
@@ -3716,8 +3968,8 @@
    "title_fr": "Un bon patron",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 672,
+   "last_seen": "2026-12-03",
+   "last_seances": 271,
    "peak_seances": 938,
    "tmdb": {
     "status": "ok",
@@ -3748,8 +4000,8 @@
    "title_fr": "La Montagne d'or",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
    "peak_seances": 7,
    "tmdb": {
     "status": "ok",
@@ -3764,8 +4016,8 @@
    "title_fr": "Le Merveilleux hiver de Tom le chat",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 346,
+   "last_seen": "2026-12-03",
+   "last_seances": 334,
    "peak_seances": 346,
    "tmdb": {
     "status": "ok",
@@ -3780,8 +4032,8 @@
    "title_fr": "Kraken",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 27,
+   "last_seen": "2026-12-03",
+   "last_seances": 21,
    "peak_seances": 228,
    "tmdb": {
     "status": "ok",
@@ -3812,12 +4064,12 @@
    "title_fr": "Hamlet (Comédie-Française)",
    "release_date": "2026-09-15",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 11,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1709002,
     "score": 1.1,
     "reason": "meilleur candidat Hamlet (2026) #1709002 score 1.10, pas d'imdb_id"
@@ -3827,8 +4079,8 @@
    "title_fr": "Irish Travellers",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 145,
+   "last_seen": "2026-12-03",
+   "last_seances": 107,
    "peak_seances": 212,
    "tmdb": {
     "status": "ok",
@@ -3874,8 +4126,8 @@
    "title_fr": "Scrooge",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 970,
+   "last_seen": "2026-12-03",
+   "last_seances": 896,
    "peak_seances": 970,
    "tmdb": {
     "status": "ok",
@@ -3935,7 +4187,7 @@
    "title_fr": "La Porte des dieux",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 4,
    "tmdb": {
@@ -3967,12 +4219,12 @@
    "title_fr": "Silences",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 12,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 88,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1729337,
     "score": 1.1,
     "reason": "meilleur candidat Silences (2026) #1729337 score 1.10, pas d'imdb_id"
@@ -3982,7 +4234,7 @@
    "title_fr": "Le Printemps vint en riant",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 7,
    "tmdb": {
@@ -3998,8 +4250,8 @@
    "title_fr": "Quelques mots d'amour",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 298,
+   "last_seen": "2026-12-03",
+   "last_seances": 136,
    "peak_seances": 783,
    "tmdb": {
     "status": "ok",
@@ -4029,7 +4281,7 @@
    "title_fr": "Il était une fois le printemps",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 4,
    "tmdb": {
@@ -4045,8 +4297,8 @@
    "title_fr": "Club Kid",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 262,
+   "last_seen": "2026-12-03",
+   "last_seances": 196,
    "peak_seances": 262,
    "tmdb": {
     "status": "ok",
@@ -4092,8 +4344,8 @@
    "title_fr": "Ce qui nous mène à toi",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 305,
+   "last_seen": "2026-12-03",
+   "last_seances": 258,
    "peak_seances": 305,
    "tmdb": {
     "status": "ok",
@@ -4124,7 +4376,7 @@
    "title_fr": "Leviticus",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 2,
    "peak_seances": 66,
    "tmdb": {
@@ -4140,22 +4392,37 @@
    "title_fr": "Fouilles",
    "release_date": "2026-09-17",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1624297,
     "score": 0.3,
     "reason": "meilleur candidat Fouilles du temple a Abou Simbel () #1624297 score 0.30"
+   }
+  },
+  "1000037745": {
+   "title_fr": "Train",
+   "release_date": "2026-12-04",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 15,
+   "peak_seances": 15,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1634902,
+    "score": 0.8,
+    "reason": "meilleur candidat The Train (2026) #1634902 score 0.80, réalisateur différent"
    }
   },
   "1000037846": {
    "title_fr": "Détective Conan : L'Ange déchu de l'asphalte",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 76,
    "tmdb": {
@@ -4171,9 +4438,9 @@
    "title_fr": "Le Sabre des gardiens",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 26,
-   "peak_seances": 26,
+   "last_seen": "2026-12-03",
+   "last_seances": 27,
+   "peak_seances": 27,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -4187,12 +4454,12 @@
    "title_fr": "En apparence",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1729329,
     "score": 1.1,
     "reason": "meilleur candidat En apparence (2026) #1729329 score 1.10, pas d'imdb_id"
@@ -4202,8 +4469,8 @@
    "title_fr": "Le Chant des oliviers",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 9,
+   "last_seen": "2026-12-03",
+   "last_seances": 7,
    "peak_seances": 116,
    "tmdb": {
     "status": "ok",
@@ -4218,7 +4485,7 @@
    "title_fr": "Le goût du vin de palme",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 2,
    "tmdb": {
@@ -4227,6 +4494,22 @@
     "tmdb_id": 1559449,
     "imdb_id": "tt38496306",
     "poster_path": "/unGLcswJHT2eWJcFwWjecJnVPJr.jpg",
+    "score": 1.0
+   }
+  },
+  "1000038378": {
+   "title_fr": "Claude",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 692,
+   "peak_seances": 692,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1568223,
+    "imdb_id": "tt39328361",
+    "poster_path": "/AvZYPtg0PRXKVPVdMhvWIdTiX7a.jpg",
     "score": 1.0
    }
   },
@@ -4260,7 +4543,7 @@
    "title_fr": "R. Roussil, Le Cul par Terre",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -4292,8 +4575,8 @@
    "title_fr": "Le Jour de son retour",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 41,
    "tmdb": {
     "status": "ok",
@@ -4308,9 +4591,9 @@
    "title_fr": "Il faut brûler Maman",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 1316,
-   "peak_seances": 1316,
+   "last_seen": "2026-12-03",
+   "last_seances": 1320,
+   "peak_seances": 1320,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-11",
@@ -4340,12 +4623,12 @@
    "title_fr": "Retour au collège",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 18,
+   "last_seen": "2026-12-03",
+   "last_seances": 8,
    "peak_seances": 50,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1711917,
     "score": 1.1,
     "reason": "meilleur candidat Retour au collège (2026) #1711917 score 1.10, pas d'imdb_id"
@@ -4355,12 +4638,12 @@
    "title_fr": "Li Chevalier Encre et Âme",
    "release_date": "2026-09-26",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -4384,8 +4667,8 @@
    "title_fr": "15/18",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 498,
+   "last_seen": "2026-12-03",
+   "last_seances": 387,
    "peak_seances": 498,
    "tmdb": {
     "status": "ok",
@@ -4400,8 +4683,8 @@
    "title_fr": "Carlo Acutis, un saint pour notre temps",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 134,
+   "last_seen": "2026-12-03",
+   "last_seances": 84,
    "peak_seances": 229,
    "tmdb": {
     "status": "ok",
@@ -4416,9 +4699,9 @@
    "title_fr": "Meeting The Buddha",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
-   "peak_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 3,
+   "peak_seances": 3,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -4432,8 +4715,8 @@
    "title_fr": "Face à face",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 10,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 19,
    "tmdb": {
     "status": "ok",
@@ -4463,7 +4746,7 @@
    "title_fr": "Doraemon et le Château sous-marin",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 6,
    "peak_seances": 141,
    "tmdb": {
@@ -4492,12 +4775,12 @@
    "title_fr": "Chien bleu et autres belles histoires de l'école des loisirs",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 28,
+   "last_seen": "2026-12-03",
+   "last_seances": 33,
    "peak_seances": 375,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1771120,
     "score": 1.1,
     "reason": "meilleur candidat Chien bleu et autres belles histoires de l'école des loisirs (2026) #1771120 score 1.10, pas d'imdb_id"
@@ -4507,15 +4790,16 @@
    "title_fr": "Le Noël d'Ernest et Célestine",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 583,
-   "peak_seances": 583,
+   "last_seen": "2026-12-03",
+   "last_seances": 780,
+   "peak_seances": 780,
    "tmdb": {
-    "status": "failed",
-    "checked_at": "2026-11-25",
+    "status": "ok",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1777575,
-    "score": 1.1,
-    "reason": "meilleur candidat Le Noël d'Ernest et Célestine (2026) #1777575 score 1.10, pas d'imdb_id"
+    "imdb_id": "tt52071006",
+    "poster_path": "/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+    "score": 1.0
    }
   },
   "1000041528": {
@@ -4538,8 +4822,8 @@
    "title_fr": "George Michael: The Faith Tour",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 19,
+   "last_seen": "2026-12-03",
+   "last_seances": 5,
    "peak_seances": 207,
    "tmdb": {
     "status": "ok",
@@ -4554,7 +4838,7 @@
    "title_fr": "Artus - Le Show XXL au cinéma",
    "release_date": "2026-09-24",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 448,
    "tmdb": {
@@ -4570,9 +4854,9 @@
    "title_fr": "Concert de Noël 2026 d'André Rieu : Let it snow !",
    "release_date": "2026-12-01",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 38,
-   "peak_seances": 38,
+   "last_seen": "2026-12-03",
+   "last_seances": 63,
+   "peak_seances": 63,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -4601,7 +4885,7 @@
    "title_fr": "Violence du corps de l’autre",
    "release_date": "2026-10-23",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -4617,8 +4901,8 @@
    "title_fr": "La Vie en relief - Jacques Henri Lartigue",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 9,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 76,
    "tmdb": {
     "status": "ok",
@@ -4631,8 +4915,8 @@
    "title_fr": "Les Éléphants dans la brume",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 18,
+   "last_seen": "2026-12-03",
+   "last_seances": 9,
    "peak_seances": 358,
    "tmdb": {
     "status": "ok",
@@ -4647,27 +4931,44 @@
    "title_fr": "Macbeth (Metropolitan Opera)",
    "release_date": "2026-10-17",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 133,
    "tmdb": {
-    "status": "failed",
-    "checked_at": "2026-11-25",
+    "status": "ok",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1703622,
-    "score": 1.012,
-    "reason": "meilleur candidat The Metropolitan Opera: Macbeth (2026) #1703622 score 1.01, pas d'imdb_id"
+    "imdb_id": "tt40520437",
+    "poster_path": "/5Z1rpLnrxn8LAMtDZKCfYlcPeYa.jpg",
+    "score": 1.0
+   }
+  },
+  "1000043021": {
+   "title_fr": "Samson et Dalila (Metropolitan Opera)",
+   "release_date": "2026-12-05",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 131,
+   "peak_seances": 131,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1703624,
+    "imdb_id": "tt43746565",
+    "poster_path": "/kg4bIJ65Q13UWtbyR8W0u7VQUU7.jpg",
+    "score": 1.0
    }
   },
   "1000043022": {
    "title_fr": "Così fan tutte (Metropolitan Opera)",
    "release_date": "2026-10-03",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 133,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1703620,
     "score": 1.03,
     "reason": "meilleur candidat The Metropolitan Opera: Così fan tutte (2026) #1703620 score 1.03, pas d'imdb_id"
@@ -4677,12 +4978,12 @@
    "title_fr": "Commis d'office",
    "release_date": "2026-09-09",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1728806,
     "score": 1.1,
     "reason": "meilleur candidat Commis d'office (2026) #1728806 score 1.10, pas d'imdb_id"
@@ -4708,8 +5009,8 @@
    "title_fr": "Marie Madeleine",
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 52,
+   "last_seen": "2026-12-03",
+   "last_seances": 27,
    "peak_seances": 153,
    "tmdb": {
     "status": "ok",
@@ -4724,8 +5025,8 @@
    "title_fr": "Si tu penses bien",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 43,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 954,
    "tmdb": {
     "status": "ok",
@@ -4756,12 +5057,12 @@
    "title_fr": "Maquisards",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 8,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1246704,
     "score": 0.59,
     "reason": "meilleur candidat Cu Chi's Maquisards () #1246704 score 0.59"
@@ -4787,12 +5088,12 @@
    "title_fr": "Une musique à vivre",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 4,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1762162,
     "score": 1.1,
     "reason": "meilleur candidat Une musique à vivre (2026) #1762162 score 1.10, pas d'imdb_id"
@@ -4802,9 +5103,9 @@
    "title_fr": "Congo Boy",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 222,
-   "peak_seances": 222,
+   "last_seen": "2026-12-03",
+   "last_seances": 286,
+   "peak_seances": 286,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -4833,9 +5134,9 @@
    "title_fr": "Merci d'être venu",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 55,
-   "peak_seances": 55,
+   "last_seen": "2026-12-03",
+   "last_seances": 59,
+   "peak_seances": 59,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-25",
@@ -4861,29 +5162,47 @@
     "score": 1.0
    }
   },
+  "1000044336": {
+   "title_fr": "Mon fils président",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 223,
+   "peak_seances": 223,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1731132,
+    "imdb_id": "tt44935711",
+    "poster_path": "/8SxG3fBizHic6HHBtasnxMKddlQ.jpg",
+    "score": 1.0
+   }
+  },
   "1000044473": {
    "title_fr": "“Des K-soss” comme vous dites",
    "release_date": "2026-11-26",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 16,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 17,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
-    "reason": "aucun résultat TMDB"
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1857770,
+    "score": 0.9,
+    "reason": "meilleur candidat «DES K-SOSS» COMME VOUS DITES () #1857770 score 0.90, pas d'imdb_id"
    }
   },
   "1000044518": {
    "title_fr": "Yeh Prem Mol Liya",
    "release_date": "2026-11-27",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 2,
    "peak_seances": 2,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1209723,
     "score": 0.0,
     "reason": "meilleur candidat ये प्रेम मोल लिया (2026) #1209723 score 0.00"
@@ -4907,12 +5226,12 @@
    "title_fr": "La nuit de l’enfance",
    "release_date": "2026-09-25",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -4920,7 +5239,7 @@
    "title_fr": "Melpomène",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 26,
    "tmdb": {
@@ -4936,8 +5255,8 @@
    "title_fr": "Un amour d’épouvantail",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 11,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 469,
    "tmdb": {
     "status": "ok",
@@ -4952,12 +5271,12 @@
    "title_fr": "L’Histoire de Manon (The Royal Ballet)",
    "release_date": "2026-10-27",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "last_seances": 64,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 99,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1702789,
     "score": 0.693,
     "reason": "meilleur candidat Royal Ballet & Opera 2026/27: Romeo and Juliet (2027) #1702789 score 0.69"
@@ -4967,12 +5286,12 @@
    "title_fr": "Carmen (The Royal Opera)",
    "release_date": "2026-11-10",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 91,
-   "peak_seances": 91,
+   "last_seen": "2026-12-03",
+   "last_seances": 110,
+   "peak_seances": 110,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1702759,
     "score": 0.879,
     "reason": "meilleur candidat Royal Ballet & Opera 2026/27: Carmen (2026) #1702759 score 0.88, pas d'imdb_id"
@@ -4998,12 +5317,12 @@
    "title_fr": "Le Cygne et l'enfant",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 5,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 211,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1747453,
     "score": 1.1,
     "reason": "meilleur candidat Le Cygne et l'enfant (2026) #1747453 score 1.10, pas d'imdb_id"
@@ -5013,12 +5332,12 @@
    "title_fr": "Le Monde à l'envers",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 61,
+   "last_seen": "2026-12-03",
+   "last_seances": 30,
    "peak_seances": 362,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1711490,
     "score": 1.1,
     "reason": "meilleur candidat Le Monde à l'envers (2026) #1711490 score 1.10, pas d'imdb_id"
@@ -5040,6 +5359,21 @@
     "score": 1.0
    }
   },
+  "1000045645": {
+   "title_fr": "Dog Day Evening",
+   "release_date": "2026-11-14",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
+   "peak_seances": 0,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1396674,
+    "score": 0.0,
+    "reason": "meilleur candidat 一個部門的誕生 (2026) #1396674 score 0.00"
+   }
+  },
   "1000046046": {
    "title_fr": "Autour de Lucio",
    "release_date": "2026-07-01",
@@ -5057,8 +5391,8 @@
    "title_fr": "James McNeill Whistler",
    "release_date": "2026-09-29",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 4,
    "peak_seances": 11,
    "tmdb": {
     "status": "ok",
@@ -5073,12 +5407,12 @@
    "title_fr": "Haute solitude, Jean Zay prisonnier politique",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 13,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 23,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1507336,
     "score": 0.9,
     "reason": "meilleur candidat Haute solitude (2026) #1507336 score 0.90, pas d'imdb_id"
@@ -5088,12 +5422,12 @@
    "title_fr": "The Transformers: The Movie 40th Anniversary",
    "release_date": "2026-09-17",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1610575,
     "score": 0.464,
     "reason": "meilleur candidat Transformers Animated - The Battle Begins () #1610575 score 0.46"
@@ -5103,12 +5437,12 @@
    "title_fr": "Roméo et Juliette (Opéra de Paris)",
    "release_date": "2026-11-08",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 7,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 223,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1149282,
     "score": 0.512,
     "reason": "meilleur candidat Roméo et Juliette (Opéra Bastille) (2023) #1149282 score 0.51"
@@ -5147,8 +5481,8 @@
    "title_fr": "Nos âmes libres",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 24,
+   "last_seen": "2026-12-03",
+   "last_seances": 10,
    "peak_seances": 47,
    "tmdb": {
     "status": "ok",
@@ -5163,9 +5497,9 @@
    "title_fr": "À la poursuite de l’Affreunard",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 235,
-   "peak_seances": 235,
+   "last_seen": "2026-12-03",
+   "last_seances": 276,
+   "peak_seances": 276,
    "tmdb": {
     "status": "ok",
     "checked_at": "2026-11-18",
@@ -5179,15 +5513,15 @@
    "title_fr": "Sigma",
    "release_date": "2026-10-02",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 21,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
-    "tmdb_id": 1495529,
+    "checked_at": "2026-12-03",
+    "tmdb_id": 539995,
     "score": 0.7,
-    "reason": "meilleur candidat Sigma () #1495529 score 0.70, réalisateur différent"
+    "reason": "meilleur candidat Sigma (2005) #539995 score 0.70"
    }
   },
   "1000046836": {
@@ -5233,6 +5567,19 @@
     "reason": "meilleur candidat Anesthesia (2026) #1713521 score 1.10, pas d'imdb_id"
    }
   },
+  "1000047295": {
+   "title_fr": "Ruy Blas (Comédie-Française)",
+   "release_date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 283,
+   "peak_seances": 283,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "reason": "aucun résultat TMDB"
+   }
+  },
   "1000047303": {
    "title_fr": "Katseye : Wild Hearts",
    "release_date": "2026-08-15",
@@ -5253,7 +5600,7 @@
    "title_fr": "Lorie Party 2026 au cinéma",
    "release_date": "2026-11-05",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 193,
    "tmdb": {
@@ -5284,8 +5631,8 @@
    "title_fr": "Petite Casbah",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
-   "last_seances": 73,
+   "last_seen": "2026-12-03",
+   "last_seances": 54,
    "peak_seances": 293,
    "tmdb": {
     "status": "ok",
@@ -5298,12 +5645,12 @@
    "title_fr": "Sathyavin Savithri",
    "release_date": "2026-11-27",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5323,12 +5670,27 @@
     "score": 1.0
    }
   },
+  "1000047975": {
+   "title_fr": "Eetha",
+   "release_date": "2026-12-04",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 13,
+   "peak_seances": 13,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1489396,
+    "score": 0.0,
+    "reason": "meilleur candidat ईथा (2026) #1489396 score 0.00"
+   }
+  },
   "1000048020": {
    "title_fr": "Infirmary",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 64,
+   "last_seen": "2026-12-03",
+   "last_seances": 38,
    "peak_seances": 96,
    "tmdb": {
     "status": "ok",
@@ -5343,12 +5705,12 @@
    "title_fr": "Les Vagues dans les yeux",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5356,8 +5718,8 @@
    "title_fr": "O.M Operation Mole",
    "release_date": "2026-11-20",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 15,
+   "last_seen": "2026-12-03",
+   "last_seances": 3,
    "peak_seances": 42,
    "tmdb": {
     "status": "ok",
@@ -5400,12 +5762,28 @@
     "score": 0.9
    }
   },
+  "1000048198": {
+   "title_fr": "Lilo & Scratch",
+   "release_date": "2026-11-25",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
+   "peak_seances": 0,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1720486,
+    "imdb_id": "tt43621069",
+    "poster_path": "/gjTRzHriasFFUI9ZPP7oaRTIswS.jpg",
+    "score": 1.0
+   }
+  },
   "1000048319": {
    "title_fr": "Fini de rire ! L'humour politique au garde-à-vous ?",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
-   "last_seances": 61,
+   "last_seen": "2026-12-03",
+   "last_seances": 43,
    "peak_seances": 231,
    "tmdb": {
     "status": "ok",
@@ -5420,12 +5798,12 @@
    "title_fr": "No Wifi",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1728827,
     "score": 1.1,
     "reason": "meilleur candidat No Wifi (2026) #1728827 score 1.10, pas d'imdb_id"
@@ -5435,7 +5813,7 @@
    "title_fr": "BTS World Tour 'ARIRANG' In Buenos Aires : Live viewing",
    "release_date": "2026-10-25",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 105,
    "tmdb": {
@@ -5451,12 +5829,12 @@
    "title_fr": "BTS World Tour 'ARIRANG' In São Paulo : Live viewing",
    "release_date": "2026-10-31",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 105,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1770234,
     "score": 0.643,
     "reason": "meilleur candidat BTS WORLD TOUR [ARIRANG] in São Paulo (2026) #1770234 score 0.64, réalisateur différent"
@@ -5466,7 +5844,7 @@
    "title_fr": "City Exterminator",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
@@ -5481,12 +5859,12 @@
    "title_fr": "Je veux bien",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 7,
    "peak_seances": 14,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1781041,
     "score": 1.1,
     "reason": "meilleur candidat Je veux bien (2026) #1781041 score 1.10, pas d'imdb_id"
@@ -5496,7 +5874,7 @@
    "title_fr": "La meilleure façon, c'est par accident",
    "release_date": "2026-09-18",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -5512,7 +5890,7 @@
    "title_fr": "Daayra",
    "release_date": "2026-09-18",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
@@ -5544,12 +5922,12 @@
    "title_fr": "Hanuman Ansh",
    "release_date": "2026-09-16",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1709391,
     "score": 0.0,
     "reason": "meilleur candidat हनुमान अंश (2026) #1709391 score 0.00"
@@ -5572,7 +5950,7 @@
    "title_fr": "Always Lalisa",
    "release_date": "2026-10-12",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 70,
    "tmdb": {
@@ -5588,12 +5966,12 @@
    "title_fr": "Zones Troubles",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 3,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1147051,
     "score": 0.4,
     "reason": "meilleur candidat Artistes en zones troublés (2023) #1147051 score 0.40"
@@ -5603,7 +5981,7 @@
    "title_fr": "Linkin Park: Unshatter",
    "release_date": "2026-10-01",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 54,
    "tmdb": {
@@ -5634,12 +6012,12 @@
    "title_fr": "League Of Legends Worlds 26 - Finals In Cinema",
    "release_date": "2026-11-14",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 39,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1826145,
     "score": 1.0,
     "reason": "meilleur candidat League of Legends Worlds 26 - Finals in Cinema (2026) #1826145 score 1.00, pas d'imdb_id"
@@ -5664,12 +6042,12 @@
    "title_fr": "Anbil Avan",
    "release_date": "2026-09-25",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 4,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1431738,
     "score": 0.0,
     "reason": "meilleur candidat அன்பில் அவன் (2026) #1431738 score 0.00"
@@ -5679,12 +6057,12 @@
    "title_fr": "Queen Budapest",
    "release_date": "2026-10-08",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 140,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 142773,
     "score": 0.478,
     "reason": "meilleur candidat Queen: Live in Budapest (1986) #142773 score 0.48"
@@ -5694,7 +6072,7 @@
    "title_fr": "L’idée qu’on s’en faisait",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 5,
    "tmdb": {
@@ -5710,12 +6088,12 @@
    "title_fr": "Supplique à nos fantômes",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1812911,
     "score": 1.1,
     "reason": "meilleur candidat Supplique à nos fantômes (2026) #1812911 score 1.10, pas d'imdb_id"
@@ -5725,8 +6103,8 @@
    "title_fr": "NAZA",
    "release_date": "2026-10-12",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 261,
    "tmdb": {
     "status": "ok",
@@ -5754,12 +6132,12 @@
    "title_fr": "Échos de l'Histoire Asiatique",
    "release_date": "2026-09-18",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5767,12 +6145,12 @@
    "title_fr": "Horizons de l'Asie Contemporaine",
    "release_date": "2026-09-18",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5780,15 +6158,30 @@
    "title_fr": "Mylène Farmer – Égrégore – L’avant-première",
    "release_date": "2026-10-27",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 342,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1738716,
     "score": 1.1,
     "reason": "meilleur candidat Mylène Farmer - Égrégore, l'avant-première (2026) #1738716 score 1.10, pas d'imdb_id"
+   }
+  },
+  "1000051317": {
+   "title_fr": "Ardèche",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 32,
+   "peak_seances": 32,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1776229,
+    "score": 1.1,
+    "reason": "meilleur candidat Ardèche (2026) #1776229 score 1.10, pas d'imdb_id"
    }
   },
   "1000051422": {
@@ -5825,12 +6218,12 @@
    "title_fr": "L’Himalaya Sans Filtre : Sur Les Routes De Lo",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 2,
    "peak_seances": 5,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5838,12 +6231,12 @@
    "title_fr": "Kadar The Sons of the Lord",
    "release_date": "2026-09-30",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1035353,
     "score": 0.8,
     "reason": "meilleur candidat Kadar The Sons of the Lord (2022) #1035353 score 0.80"
@@ -5853,12 +6246,12 @@
    "title_fr": "Artou",
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 3,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1777749,
     "score": 1.1,
     "reason": "meilleur candidat Artou (2026) #1777749 score 1.10, pas d'imdb_id"
@@ -5868,12 +6261,12 @@
    "title_fr": "Al Atlas, Les Disparus d’un Royaume",
    "release_date": "2026-10-04",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5881,7 +6274,7 @@
    "title_fr": "Dorothy",
    "release_date": "2026-09-25",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 6,
    "tmdb": {
@@ -5896,12 +6289,12 @@
    "title_fr": "Dernier coup de chapeau pour Capelito",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 121,
-   "peak_seances": 121,
+   "last_seen": "2026-12-03",
+   "last_seances": 133,
+   "peak_seances": 133,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5909,12 +6302,12 @@
    "title_fr": "Mais qui a tué Marcel ? Un été 76",
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1785677,
     "score": 1.1,
     "reason": "meilleur candidat Mais qui a tué Marcel ? Un été 76 (2026) #1785677 score 1.10, pas d'imdb_id"
@@ -5924,12 +6317,12 @@
    "title_fr": "Louve, une vie dans les Alpes",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 63,
+   "last_seen": "2026-12-03",
+   "last_seances": 46,
    "peak_seances": 66,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1782593,
     "score": 1.1,
     "reason": "meilleur candidat Louve, une vie dans les Alpes (2026) #1782593 score 1.10, pas d'imdb_id"
@@ -5939,12 +6332,12 @@
    "title_fr": "Peppa fête Noël",
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
-   "last_seances": 128,
+   "last_seen": "2026-12-03",
+   "last_seances": 91,
    "peak_seances": 209,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -5952,12 +6345,12 @@
    "title_fr": "Meesaya Murukku 2",
    "release_date": "2026-09-25",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 26,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-18",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1538457,
     "score": 0.111,
     "reason": "meilleur candidat மீசைய முருக்கு 2 (2026) #1538457 score 0.11"
@@ -5967,8 +6360,8 @@
    "title_fr": "Papa où t'es ?",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 160,
+   "last_seen": "2026-12-03",
+   "last_seances": 74,
    "peak_seances": 259,
    "tmdb": {
     "status": "ok",
@@ -5983,7 +6376,7 @@
    "title_fr": "Rammstein - Live in Mexico City",
    "release_date": "2026-11-06",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 58,
    "tmdb": {
@@ -5999,12 +6392,12 @@
    "title_fr": "Aaram",
    "release_date": "2026-10-02",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 2,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 741075,
     "score": 0.533,
     "reason": "meilleur candidat AARAMBH (2020) #741075 score 0.53"
@@ -6042,12 +6435,12 @@
    "title_fr": "Imagine !",
    "release_date": "2026-09-27",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-19",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-18",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1511515,
     "score": 0.8,
     "reason": "meilleur candidat Imagine (2026) #1511515 score 0.80, réalisateur différent"
@@ -6057,12 +6450,12 @@
    "title_fr": "Gruffalo, de père en fils",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 154,
-   "peak_seances": 154,
+   "last_seen": "2026-12-03",
+   "last_seances": 230,
+   "peak_seances": 230,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1782614,
     "score": 1.1,
     "reason": "meilleur candidat Gruffalo, de père en fils (2026) #1782614 score 1.10, pas d'imdb_id"
@@ -6072,12 +6465,12 @@
    "title_fr": "La passion de la liberté, une histoire populaire de la Grèce",
    "release_date": "2026-11-20",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 6,
    "peak_seances": 6,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -6085,7 +6478,7 @@
    "title_fr": "Karaoke Murder",
    "release_date": "2026-10-29",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 8,
    "tmdb": {
@@ -6101,12 +6494,12 @@
    "title_fr": "Ailleurs",
    "release_date": "2026-09-20",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1401056,
     "score": 0.7,
     "reason": "meilleur candidat Another Place () #1401056 score 0.70, réalisateur différent"
@@ -6116,12 +6509,12 @@
    "title_fr": "Avarachan & Sons",
    "release_date": "2026-10-02",
    "first_seen": "2026-09-30",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1290035,
     "score": 0.715,
     "reason": "meilleur candidat അവറാച്ചൻ & Sons (2026) #1290035 score 0.72"
@@ -6131,8 +6524,8 @@
    "title_fr": "Tu ne jugeras point",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 4,
+   "last_seen": "2026-12-03",
+   "last_seances": 3,
    "peak_seances": 10,
    "tmdb": {
     "status": "ok",
@@ -6147,22 +6540,38 @@
    "title_fr": "Panoptês",
    "release_date": "2026-10-31",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1772828,
     "score": 0.5,
     "reason": "meilleur candidat Panoptes (1994) #1772828 score 0.50, réalisateur différent"
+   }
+  },
+  "1000053408": {
+   "title_fr": "Mayan - Chapter 1",
+   "release_date": "2026-12-03",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
+   "peak_seances": 1,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1654912,
+    "imdb_id": "tt40919730",
+    "poster_path": "/e3VbauH2akTrQUmPJ7inhqDzKgE.jpg",
+    "score": 0.85
    }
   },
   "1000053534": {
    "title_fr": "Stray Kids World Tour <RUN IT> Live viewing",
    "release_date": "2026-11-07",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 175,
    "tmdb": {
@@ -6178,12 +6587,12 @@
    "title_fr": "Centenaires",
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 2,
    "peak_seances": 4,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1657380,
     "score": 0.524,
     "reason": "meilleur candidat Martinique, terre de centenaires (2025) #1657380 score 0.52"
@@ -6193,12 +6602,12 @@
    "title_fr": "Faire Santé Commune",
    "release_date": "2026-11-12",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-26",
-   "last_seances": 8,
+   "last_seen": "2026-12-03",
+   "last_seances": 6,
    "peak_seances": 12,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -6206,12 +6615,12 @@
    "title_fr": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING",
    "release_date": "2026-11-21",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 89,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1820083,
     "score": 0.8,
     "reason": "meilleur candidat BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWING (2026) #1820083 score 0.80, réalisateur différent"
@@ -6221,22 +6630,37 @@
    "title_fr": "Consortium",
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1269631,
     "score": 0.537,
     "reason": "meilleur candidat El Consorcio (2024) #1269631 score 0.54, réalisateur différent"
+   }
+  },
+  "1000054484": {
+   "title_fr": "Le Pape en France, au cœur d'un voyage historique",
+   "release_date": "2026-12-06",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 315,
+   "peak_seances": 315,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1816846,
+    "score": 1.1,
+    "reason": "meilleur candidat Le Pape en France, au cœur d’un voyage historique (2026) #1816846 score 1.10, pas d'imdb_id"
    }
   },
   "1000054488": {
    "title_fr": "John Doe",
    "release_date": "2026-11-13",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 3,
    "tmdb": {
@@ -6252,12 +6676,12 @@
    "title_fr": "Il y a les maquis",
    "release_date": "2026-09-26",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "last_seances": 6,
+   "last_seen": "2026-12-03",
+   "last_seances": 4,
    "peak_seances": 12,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -6265,22 +6689,38 @@
    "title_fr": "Chicken Shop Date: The Final Series",
    "release_date": "2026-11-24",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1809905,
     "score": 1.1,
     "reason": "meilleur candidat Chicken Shop Date: The Final Series (2026) #1809905 score 1.10, pas d'imdb_id"
+   }
+  },
+  "1000054539": {
+   "title_fr": "Confluence",
+   "release_date": "2026-12-07",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
+   "peak_seances": 1,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 1855995,
+    "imdb_id": "tt52701165",
+    "poster_path": "/jTRZqtkeVdHjw5whEiNrJO3vI2O.jpg",
+    "score": 1.0
    }
   },
   "1000054650": {
    "title_fr": "Entretien avec un requin",
    "release_date": "2026-09-12",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 1,
    "peak_seances": 1,
    "tmdb": {
@@ -6296,12 +6736,12 @@
    "title_fr": "Fractures - mémoire et souvenir",
    "release_date": "2026-11-25",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 2,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 2,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1385202,
     "score": 0.7,
     "reason": "meilleur candidat Fractures () #1385202 score 0.70"
@@ -6324,12 +6764,12 @@
    "title_fr": "Piou-piou : amis ou ennemis ?",
    "release_date": "2026-11-23",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 3,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1147378,
     "score": 0.567,
     "reason": "meilleur candidat Piou Piou Piou () #1147378 score 0.57"
@@ -6339,12 +6779,12 @@
    "title_fr": "Un peu, beaucoup, passionnément, à la folie !",
    "release_date": "2026-11-19",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
-   "last_seances": 0,
+   "last_seen": "2026-12-03",
+   "last_seances": 1,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1768387,
     "score": 0.4,
     "reason": "meilleur candidat Un train peut en cacher un autre [Marcel ! (I, II, III, IV)] (2026) #1768387 score 0.40"
@@ -6354,27 +6794,27 @@
    "title_fr": "Peer Gynt",
    "release_date": "2026-11-08",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
-    "tmdb_id": 267184,
+    "checked_at": "2026-12-03",
+    "tmdb_id": 453199,
     "score": 0.7,
-    "reason": "meilleur candidat Peer Gynt (2006) #267184 score 0.70"
+    "reason": "meilleur candidat Peer Gynt (1915) #453199 score 0.70"
    }
   },
   "1000055566": {
    "title_fr": "Les sentinelles",
    "release_date": "2026-11-15",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
-   "last_seances": 1,
+   "last_seen": "2026-12-03",
+   "last_seances": 0,
    "peak_seances": 2,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1213445,
     "score": 0.567,
     "reason": "meilleur candidat Les Sentinelles de l'oubli (2023) #1213445 score 0.57"
@@ -6384,22 +6824,38 @@
    "title_fr": "Nowhere",
    "release_date": "2026-11-18",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-03",
     "tmdb_id": 1821606,
     "score": 0.737,
     "reason": "meilleur candidat From Nowhere (2026) #1821606 score 0.74"
+   }
+  },
+  "1000055612": {
+   "title_fr": "Spider-Man: \"Brand New\" Brand New Day",
+   "release_date": "2026-12-02",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 215,
+   "peak_seances": 215,
+   "tmdb": {
+    "status": "ok",
+    "checked_at": "2026-12-03",
+    "tmdb_id": 969681,
+    "imdb_id": "tt22084616",
+    "poster_path": "/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
+    "score": 0.928
    }
   },
   "1000055878": {
    "title_fr": "Prologue",
    "release_date": "2026-11-10",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-03",
    "last_seances": 0,
    "peak_seances": 0,
    "tmdb": {
@@ -6409,6 +6865,19 @@
     "imdb_id": "tt0234530",
     "poster_path": "/34c3g0jT6Zn5a3Yd2P97EGsTIWS.jpg",
     "score": 1.0
+   }
+  },
+  "1000056121": {
+   "title_fr": "Deux brins de laine",
+   "release_date": "2026-11-18",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "last_seances": 2,
+   "peak_seances": 2,
+   "tmdb": {
+    "status": "failed",
+    "checked_at": "2026-12-03",
+    "reason": "aucun résultat TMDB"
    }
   }
  }
