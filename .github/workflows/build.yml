@@ -7,11 +7,6 @@ on:
     - cron: "17 6 * * 4"
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
 concurrency:
   group: build
   cancel-in-progress: false
@@ -19,9 +14,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: write
+      pages: write
     steps:
       - uses: actions/checkout@v7
 
@@ -58,5 +53,26 @@ jobs:
         with:
           path: dist
 
+  # Job séparé : « Re-run failed jobs » redéploie sans relancer le pipeline ni le commit.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      # GitHub met parfois un moment à rendre l'artefact visible (« Found 0 artifact(s) »).
+      - name: Attente avant nouvel essai
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+
+      - id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5

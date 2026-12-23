@@ -143,7 +143,8 @@ compte moins de 20 films, ou s'il a baissé de plus de 50 % par rapport à l'ex�
 
 Workflow `.github/workflows/build.yml` : mercredi et jeudi à 06 h 17 UTC, plus
 déclenchement manuel. Enchaînement : tests → pipeline `--refresh-all` → commit de
-`data/state.json` → publication de `dist/` sur Pages.
+`data/state.json` → publication de `dist/` sur Pages. Le déploiement est un job séparé, réessayé
+une fois après 60 s. S'il échoue encore, *Re-run failed jobs* ne relance que lui.
 
 Mise en place, une seule fois :
 1. dépôt **public** (GitHub Pages gratuit) ; l'URL n'est référencée nulle part, mais elle est accessible à qui la connaît ;
