@@ -26,7 +26,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 6,
+   "last_seances": 5,
    "peak_seances": 16,
    "tmdb": {
     "status": "ok",
@@ -280,7 +280,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 6,
+   "last_seances": 5,
    "peak_seances": 69,
    "tmdb": {
     "status": "ok",
@@ -328,7 +328,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 759,
+   "last_seances": 724,
    "peak_seances": 759,
    "tmdb": {
     "status": "ok",
@@ -439,7 +439,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 8,
+   "last_seances": 7,
    "peak_seances": 298,
    "tmdb": {
     "status": "ok",
@@ -519,7 +519,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 111,
+   "last_seances": 107,
    "peak_seances": 111,
    "tmdb": {
     "status": "ok",
@@ -567,7 +567,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 24,
+   "last_seances": 16,
    "peak_seances": 791,
    "tmdb": {
     "status": "ok",
@@ -583,7 +583,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 146,
+   "last_seances": 101,
    "peak_seances": 793,
    "tmdb": {
     "status": "ok",
@@ -679,7 +679,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 23,
+   "last_seances": 29,
    "peak_seances": 355,
    "tmdb": {
     "status": "ok",
@@ -790,7 +790,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 19,
+   "last_seances": 10,
    "peak_seances": 296,
    "tmdb": {
     "status": "ok",
@@ -806,7 +806,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 8,
+   "last_seances": 5,
    "peak_seances": 122,
    "tmdb": {
     "status": "ok",
@@ -918,7 +918,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 24,
+   "last_seances": 20,
    "peak_seances": 449,
    "tmdb": {
     "status": "ok",
@@ -1110,7 +1110,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 69,
+   "last_seances": 109,
    "peak_seances": 534,
    "tmdb": {
     "status": "ok",
@@ -1158,7 +1158,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 0,
+   "last_seances": 1,
    "peak_seances": 319,
    "tmdb": {
     "status": "ok",
@@ -1270,7 +1270,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 206,
+   "last_seances": 285,
    "peak_seances": 1017,
    "tmdb": {
     "status": "ok",
@@ -1286,7 +1286,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 6,
+   "last_seances": 5,
    "peak_seances": 195,
    "tmdb": {
     "status": "ok",
@@ -1302,7 +1302,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 83,
+   "last_seances": 60,
    "peak_seances": 1158,
    "tmdb": {
     "status": "ok",
@@ -1334,7 +1334,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 15,
+   "last_seances": 10,
    "peak_seances": 154,
    "tmdb": {
     "status": "ok",
@@ -1414,7 +1414,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 88,
+   "last_seances": 87,
    "peak_seances": 88,
    "tmdb": {
     "status": "ok",
@@ -1509,7 +1509,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 41,
+   "last_seances": 37,
    "peak_seances": 1348,
    "tmdb": {
     "status": "ok",
@@ -1746,7 +1746,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 2,
    "peak_seances": 59,
    "tmdb": {
     "status": "ok",
@@ -1825,7 +1825,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 571,
+   "last_seances": 535,
    "peak_seances": 571,
    "tmdb": {
     "status": "ok",
@@ -1937,7 +1937,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 564,
+   "last_seances": 520,
    "peak_seances": 564,
    "tmdb": {
     "status": "ok",
@@ -1985,7 +1985,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 56,
+   "last_seances": 47,
    "peak_seances": 261,
    "tmdb": {
     "status": "ok",
@@ -2223,7 +2223,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 82,
+   "last_seances": 62,
    "peak_seances": 531,
    "tmdb": {
     "status": "ok",
@@ -2349,7 +2349,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 21,
+   "last_seances": 11,
    "peak_seances": 894,
    "tmdb": {
     "status": "ok",
@@ -2461,7 +2461,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 14,
+   "last_seances": 9,
    "peak_seances": 326,
    "tmdb": {
     "status": "ok",
@@ -2573,7 +2573,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 28,
+   "last_seances": 26,
    "peak_seances": 28,
    "tmdb": {
     "status": "ok",
@@ -2621,7 +2621,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 7,
+   "last_seances": 4,
    "peak_seances": 383,
    "tmdb": {
     "status": "ok",
@@ -2701,7 +2701,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 155,
+   "last_seances": 145,
    "peak_seances": 155,
    "tmdb": {
     "status": "ok",
@@ -2797,7 +2797,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 123,
+   "last_seances": 96,
    "peak_seances": 1187,
    "tmdb": {
     "status": "ok",
@@ -2861,7 +2861,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 1,
+   "last_seances": 0,
    "peak_seances": 8,
    "tmdb": {
     "status": "ok",
@@ -2893,7 +2893,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 5,
+   "last_seances": 3,
    "peak_seances": 1249,
    "tmdb": {
     "status": "ok",
@@ -2953,7 +2953,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 12,
+   "last_seances": 11,
    "peak_seances": 921,
    "tmdb": {
     "status": "ok",
@@ -3081,7 +3081,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 3,
    "peak_seances": 232,
    "tmdb": {
     "status": "ok",
@@ -3097,7 +3097,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 72,
+   "last_seances": 54,
    "peak_seances": 1380,
    "tmdb": {
     "status": "ok",
@@ -3160,7 +3160,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 15,
+   "last_seances": 13,
    "peak_seances": 74,
    "tmdb": {
     "status": "ok",
@@ -3254,7 +3254,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 11,
+   "last_seances": 45,
    "peak_seances": 698,
    "tmdb": {
     "status": "ok",
@@ -3477,7 +3477,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 28,
+   "last_seances": 17,
    "peak_seances": 491,
    "tmdb": {
     "status": "ok",
@@ -3556,7 +3556,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 2,
+   "last_seances": 0,
    "peak_seances": 128,
    "tmdb": {
     "status": "ok",
@@ -3572,7 +3572,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 112,
+   "last_seances": 106,
    "peak_seances": 112,
    "tmdb": {
     "status": "ok",
@@ -3620,7 +3620,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 6,
+   "last_seances": 4,
    "peak_seances": 870,
    "tmdb": {
     "status": "ok",
@@ -3652,7 +3652,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 21,
+   "last_seances": 15,
    "peak_seances": 902,
    "tmdb": {
     "status": "ok",
@@ -3795,7 +3795,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 3,
    "peak_seances": 562,
    "tmdb": {
     "status": "ok",
@@ -3811,7 +3811,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 3,
    "peak_seances": 345,
    "tmdb": {
     "status": "ok",
@@ -3843,7 +3843,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 2,
+   "last_seances": 0,
    "peak_seances": 41,
    "tmdb": {
     "status": "ok",
@@ -4193,7 +4193,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 5,
+   "last_seances": 4,
    "peak_seances": 1058,
    "tmdb": {
     "status": "ok",
@@ -4239,7 +4239,7 @@
    "release_date": "2026-12-25",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 20,
+   "last_seances": 17,
    "peak_seances": 20,
    "tmdb": {
     "status": "ok",
@@ -4271,7 +4271,7 @@
    "release_date": "2026-10-21",
    "first_seen": "2026-10-21",
    "last_seen": "2026-12-23",
-   "last_seances": 5,
+   "last_seances": 6,
    "peak_seances": 501,
    "tmdb": {
     "status": "ok",
@@ -4398,7 +4398,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 8,
+   "last_seances": 6,
    "peak_seances": 1030,
    "tmdb": {
     "status": "ok",
@@ -4430,7 +4430,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 41,
+   "last_seances": 33,
    "peak_seances": 938,
    "tmdb": {
     "status": "ok",
@@ -4478,7 +4478,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 199,
+   "last_seances": 184,
    "peak_seances": 346,
    "tmdb": {
     "status": "ok",
@@ -4555,7 +4555,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 24,
+   "last_seances": 23,
    "peak_seances": 212,
    "tmdb": {
     "status": "ok",
@@ -4618,7 +4618,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 218,
+   "last_seances": 146,
    "peak_seances": 970,
    "tmdb": {
     "status": "ok",
@@ -4742,7 +4742,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 19,
+   "last_seances": 16,
    "peak_seances": 783,
    "tmdb": {
     "status": "ok",
@@ -4789,7 +4789,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 80,
+   "last_seances": 114,
    "peak_seances": 262,
    "tmdb": {
     "status": "ok",
@@ -4836,7 +4836,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 48,
+   "last_seances": 38,
    "peak_seances": 305,
    "tmdb": {
     "status": "ok",
@@ -5050,7 +5050,7 @@
    "release_date": "2026-12-24",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 38,
+   "last_seances": 37,
    "peak_seances": 38,
    "tmdb": {
     "status": "ok",
@@ -5114,7 +5114,7 @@
    "release_date": "2026-12-23",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 65,
+   "last_seances": 60,
    "peak_seances": 65,
    "tmdb": {
     "status": "ok",
@@ -5130,7 +5130,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 185,
+   "last_seances": 136,
    "peak_seances": 1330,
    "tmdb": {
     "status": "ok",
@@ -5206,7 +5206,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 32,
+   "last_seances": 26,
    "peak_seances": 498,
    "tmdb": {
     "status": "ok",
@@ -5285,7 +5285,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 2,
    "peak_seances": 141,
    "tmdb": {
     "status": "ok",
@@ -5361,7 +5361,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 2,
+   "last_seances": 1,
    "peak_seances": 207,
    "tmdb": {
     "status": "ok",
@@ -5454,7 +5454,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 8,
+   "last_seances": 7,
    "peak_seances": 358,
    "tmdb": {
     "status": "ok",
@@ -5470,7 +5470,7 @@
    "release_date": "2026-10-17",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 21,
+   "last_seances": 22,
    "peak_seances": 133,
    "tmdb": {
     "status": "ok",
@@ -5826,7 +5826,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 12,
+   "last_seances": 10,
    "peak_seances": 469,
    "tmdb": {
     "status": "ok",
@@ -5857,7 +5857,7 @@
    "release_date": "2026-11-10",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 36,
+   "last_seances": 35,
    "peak_seances": 111,
    "tmdb": {
     "status": "failed",
@@ -5903,7 +5903,7 @@
    "release_date": "2026-10-07",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-23",
-   "last_seances": 12,
+   "last_seances": 11,
    "peak_seances": 362,
    "tmdb": {
     "status": "failed",
@@ -5978,7 +5978,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 6,
+   "last_seances": 4,
    "peak_seances": 23,
    "tmdb": {
     "status": "failed",
@@ -6249,7 +6249,7 @@
    "release_date": "2026-10-14",
    "first_seen": "2026-10-14",
    "last_seen": "2026-12-23",
-   "last_seances": 28,
+   "last_seances": 23,
    "peak_seances": 293,
    "tmdb": {
     "status": "ok",
@@ -6307,7 +6307,7 @@
    "release_date": "2026-11-11",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-23",
-   "last_seances": 13,
+   "last_seances": 10,
    "peak_seances": 96,
    "tmdb": {
     "status": "ok",
@@ -6400,7 +6400,7 @@
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
    "last_seen": "2026-12-23",
-   "last_seances": 20,
+   "last_seances": 19,
    "peak_seances": 231,
    "tmdb": {
     "status": "ok",
@@ -6644,12 +6644,12 @@
    "title_fr": "League Of Legends Worlds 26 - Finals In Cinema",
    "release_date": "2026-11-14",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-23",
    "last_seances": 0,
    "peak_seances": 39,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-12-16",
+    "checked_at": "2026-12-23",
     "tmdb_id": 1826145,
     "score": 1.0,
     "reason": "meilleur candidat League of Legends Worlds 26 - Finals in Cinema (2026) #1826145 score 1.00, pas d'imdb_id"
@@ -6782,12 +6782,12 @@
    "title_fr": "Popitsa - Paris - La Lune",
    "release_date": "2026-09-23",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-12-23",
    "last_seances": 0,
    "peak_seances": 1,
    "tmdb": {
     "status": "failed",
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-23",
     "reason": "aucun résultat TMDB"
    }
   },
@@ -6983,7 +6983,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 54,
+   "last_seances": 47,
    "peak_seances": 66,
    "tmdb": {
     "status": "failed",
@@ -7014,7 +7014,7 @@
    "release_date": "2026-11-04",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-23",
-   "last_seances": 70,
+   "last_seances": 51,
    "peak_seances": 209,
    "tmdb": {
     "status": "failed",
@@ -7043,7 +7043,7 @@
    "release_date": "2026-10-28",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-23",
-   "last_seances": 8,
+   "last_seances": 6,
    "peak_seances": 259,
    "tmdb": {
     "status": "ok",
@@ -7343,7 +7343,7 @@
    "release_date": "2026-12-29",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 80,
+   "last_seances": 79,
    "peak_seances": 80,
    "tmdb": {
     "status": "failed",
@@ -7463,7 +7463,7 @@
    "release_date": "2026-12-24",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 5,
+   "last_seances": 3,
    "peak_seances": 5,
    "tmdb": {
     "status": "failed",
@@ -7478,7 +7478,7 @@
    "release_date": "2026-12-24",
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
-   "last_seances": 4,
+   "last_seances": 3,
    "peak_seances": 4,
    "tmdb": {
     "status": "failed",
